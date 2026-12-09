@@ -49,7 +49,7 @@ const Highlights = ({ title, icon, items }) => (
 ========================= */
 const CaseStudyCard = ({ data }) => (
   <div className="mtop15p">
-    <div style={{ minHeight:"73vh" }}>
+    <div>
       <div>
       <Badge type="danger" label={<b>Case #{data.index}</b>} size="12" />
 
@@ -116,11 +116,7 @@ const CaseStudyCard = ({ data }) => (
 ========================= */
 
 const ImgDisplay = ({ src }) =>{
-  return (<div style={{
-    display: "flex",
-    alignItems: "center",      // Vertical center
-    justifyContent: "center",  // Horizontal center
-    height: "73vh"             // Needed for vertical centering
+  return (<div style={{ height: "auto"             // Needed for vertical centering
   }}
 >
   <img
@@ -129,8 +125,6 @@ const ImgDisplay = ({ src }) =>{
     style={{
       width: "100%",
       height: "auto",
-      maxHeight: "73vh",
-      objectFit: "contain"
     }}
   /></div>);
 }

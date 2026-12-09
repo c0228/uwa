@@ -17,8 +17,8 @@ const Welcome = () =>{
         <Row className="mtop15p">
             <Col md={2}></Col>
             <Col md={4}>
-                <TextBox name="surname" label="Tenant's Aadhar Number" placeholder="XXXX - XXXX - XXXX - XXXX" />
-                <TextBoxSubTitle label="Please enter a valid 16-digit Aadhar Card number." />
+                <TextBox name="surname" label="Tenant's Aadhar Number" placeholder="XXXX - XXXX" />
+                <TextBoxSubTitle label="Please enter last 8-digits of Aadhar Card number." />
             </Col>
             <Col md={4}>
                 <Select label="Tenant's Date of Birth Year" placeholder="Select Year" fontSize="12"

@@ -33,6 +33,7 @@ export const CastStudyData = [
   },
   {
     index: "03",
+    img:"assets/images/case-study-03.png",
     title: "Unreported Tenants (Police Verification Failure)",
     desc: (<span>Tenant occupies house <b>without police or identity verification.</b></span>),
     riskToSociety: ["Police notices to owner / society", "Criminal liability", "Security audits fail"],
@@ -41,6 +42,7 @@ export const CastStudyData = [
   },
   {
     index: "04",
+    img:"assets/images/case-study-04.png",
     title: "Subletting Without Owner or Society Approval",
     desc: (<span>Tenant illegally <b>sublets the house</b> to third parties.</span>),
     riskToSociety: ["Unknown residents", "Overcrowding", "Safety and hygiene issues", "Rule violations in gated communities"],
@@ -49,6 +51,7 @@ export const CastStudyData = [
   },
   {
     index: "05",
+    img:"assets/images/case-study-05.png",
     title: "Uneducated Tenant – Consent Disputes",
     desc: (<span>Tenant later claims: <b>"I didn’t understand the agreement"</b> or "I never agreed to those terms."</span>),
     riskToSociety: ["Legal disputes", "Agreement validity questioned", "Owner helpless in court"],
@@ -58,6 +61,7 @@ export const CastStudyData = [
   },
   {
     index: "06",
+    img:"assets/images/case-study-06.png",
     title: "Forged Rental Agreements",
     desc: (<span>Tenant submits <b>fake or edited rental agreements</b> to society or police.</span>),
     riskToSociety: ["Trust breakdown", "Legal complications", "Police scrutiny"],
@@ -66,6 +70,7 @@ export const CastStudyData = [
   },
   {
     index: "07",
+    img:"assets/images/case-study-07.png",
     title: "Multiple Occupants Not Declared",
     desc: "Tenant declares one occupant but houses multiple people.",
     riskToSociety: ["Fire safety violations", "Water & electricity misuse", "Security concerns"],
@@ -74,6 +79,7 @@ export const CastStudyData = [
   },
   {
     index: "08",
+    img:"assets/images/case-study-08.png",
     title: "Tenant Disappears Without Trace",
     desc: "Tenant vacates suddenly, leaving dues and no forwarding details.",
     riskToSociety: ["Financial loss","Legal dead-ends","No proof of occupancy"],
