@@ -9,7 +9,7 @@ const Welcome = () =>{
  return (<div>
     <div className="p-5" style={{ backgroundColor:'#fbf7f7', borderTop:'1px solid #ccc', borderBottom:'1px solid #ccc'  }}>
     <div align="center">
-        <div><h2 style={{ color:'#000' }}><b>Know Your Tenant Before They Move In | Instant Verification | Simple & Secure</b></h2></div>
+        <div><h2 style={{ color:'#000' }}><b>{process.env.APP_NAME} Before They Move In | Instant Verification | Simple & Secure</b></h2></div>
         <div className="mtop15p"><h3 style={{ color:'#343434' }}><i>"Protect your property and peace of mind with easy tenant verification"</i></h3></div>
     </div>
     <div className="p-4">

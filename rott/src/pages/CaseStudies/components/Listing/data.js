@@ -37,7 +37,7 @@ export const CastStudyData = [
     title: "Unreported Tenants (Police Verification Failure)",
     desc: (<span>Tenant occupies house <b>without police or identity verification.</b></span>),
     riskToSociety: ["Police notices to owner / society", "Criminal liability", "Security audits fail"],
-    kytResolution: ["Mandatory KYT check before move-in", "Digital verification logs", "Time-stamped consent & verification proof"],
+    kytResolution: ["Mandatory "+process.env.APP_SHORTER_NAME+" check before move-in", "Digital verification logs", "Time-stamped consent & verification proof"],
     outcome: "Society remains compliant with local police verification norms."
   },
   {
@@ -46,7 +46,7 @@ export const CastStudyData = [
     title: "Subletting Without Owner or Society Approval",
     desc: (<span>Tenant illegally <b>sublets the house</b> to third parties.</span>),
     riskToSociety: ["Unknown residents", "Overcrowding", "Safety and hygiene issues", "Rule violations in gated communities"],
-    kytResolution: ["Each occupant requires KYT verification", "OTP-based consent for new tenants", "Digital trail for occupant changes"],
+    kytResolution: ["Each occupant requires "+process.env.APP_SHORTER_NAME+" verification", "OTP-based consent for new tenants", "Digital trail for occupant changes"],
     outcome: "No occupant can enter without verified consent and records."
   },
   {
@@ -74,7 +74,7 @@ export const CastStudyData = [
     title: "Multiple Occupants Not Declared",
     desc: "Tenant declares one occupant but houses multiple people.",
     riskToSociety: ["Fire safety violations", "Water & electricity misuse", "Security concerns"],
-    kytResolution: ["Occupant-wise KYT onboarding","RWA / owner visibility (role-based)","Digital occupancy records"],
+    kytResolution: ["Occupant-wise "+process.env.APP_SHORTER_NAME+" onboarding","RWA / owner visibility (role-based)","Digital occupancy records"],
     outcome: "Full transparency of who lives inside the society."
   },
   {

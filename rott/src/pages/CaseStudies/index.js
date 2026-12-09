@@ -23,7 +23,7 @@ const CaseStudies = () =>{
             <h5 className="card-title mt-2">Apartment Owner Avoided Rental Fraud</h5>
             <p className="card-text text-muted">
               A landlord in Hyderabad was about to rent out a 2BHK apartment.
-              KYT verification revealed identity mismatch and previous rent default indicators.
+              {process.env.APP_SHORTER_NAME} verification revealed identity mismatch and previous rent default indicators.
             </p>
 
             <ul className="list-group list-group-flush mb-3">
@@ -46,17 +46,17 @@ const CaseStudies = () =>{
             <h5 className="card-title mt-2">Property Manager Reduced Legal Disputes</h5>
             <p className="card-text text-muted">
               A commercial building owner faced frequent disputes due to undocumented tenants.
-              KYT ensured verification before onboarding.
+              {process.env.APP_SHORTER_NAME} ensured verification before onboarding.
             </p>
 
             <ul className="list-group list-group-flush mb-3">
-              <li className="list-group-item">✔ KYT verification before lease</li>
+              <li className="list-group-item">✔ {process.env.APP_SHORTER_NAME} verification before lease</li>
               <li className="list-group-item">✔ Consent & OTP proof captured</li>
               <li className="list-group-item">✔ Digital agreement records</li>
             </ul>
 
             <p className="fw-semibold text-success">
-              Result: Zero disputes reported after KYT adoption.
+              Result: Zero disputes reported after {process.env.APP_SHORTER_NAME} adoption.
             </p>
           </div>
         </div>
@@ -68,7 +68,7 @@ const CaseStudies = () =>{
             <span className="badge bg-warning text-dark mb-2">Uneducated Tenants</span>
             <h5 className="card-title mt-2">Digital Consent Without Literacy Barriers</h5>
             <p className="card-text text-muted">
-              KYT enabled landlords to onboard tenants who could not read or write,
+              {process.env.APP_SHORTER_NAME} enabled landlords to onboard tenants who could not read or write,
               while maintaining legal consent.
             </p>
 
@@ -91,7 +91,7 @@ const CaseStudies = () =>{
             <span className="badge bg-info text-dark mb-2">PG & Hostels</span>
             <h5 className="card-title mt-2">Bulk Tenant Verification at Scale</h5>
             <p className="card-text text-muted">
-              A PG operator onboarding 200+ tenants monthly automated verification using KYT.
+              A PG operator onboarding 200+ tenants monthly automated verification using {process.env.APP_SHORTER_NAME}.
             </p>
 
             <ul className="list-group list-group-flush mb-3">
@@ -113,7 +113,7 @@ const CaseStudies = () =>{
 
 <section className="py-5 bg-white">
   <div className="container text-center">
-    <h2 className="fw-bold mb-4">KYT Platform Impact</h2>
+    <h2 className="fw-bold mb-4">{process.env.APP_SHORTER_NAME} Platform Impact</h2>
     <div className="row g-4">
       <div className="col-md-3">
         <div className="metric text-primary">95%</div>
@@ -143,7 +143,7 @@ const CaseStudies = () =>{
       No paperwork. No storage of sensitive data.
     </p>
     <a href="#" className="btn btn-primary btn-lg mt-3">
-      Start KYT Verification
+      Start {process.env.APP_SHORTER_NAME} Verification
     </a>
   </div>
 </section>

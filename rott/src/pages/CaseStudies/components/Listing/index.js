@@ -73,7 +73,7 @@ const CaseStudyCard = ({ data }) => (
 
         <Col md={6}>
           <Highlights
-            title="How KYT Resolves This?"
+            title={"How "+process.env.APP_SHORTER_NAME+" Resolves This?"}
             icon={{
               title: { label: "fa-check-circle", size: 16, color: "green" },
               list: { label: "fa-check-circle", size: 16, color: "green" }
