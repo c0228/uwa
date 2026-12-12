@@ -1,2 +1,2 @@
-.kyt-footer { border-top:1px solid #ccc;position: fixed;left: 0;bottom: 0;width: 100%;padding:15px;font-size:12px;
-    background-color: #ddd;color:#000; }
+.kyt-footer-link { color:#888;cursor:pointer; }
+.kyt-footer-link:hover { color:#ccc;padding-bottom:1px;border-bottom:1px solid #ccc; }

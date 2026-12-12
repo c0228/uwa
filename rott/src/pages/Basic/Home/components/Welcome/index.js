@@ -23,7 +23,7 @@ const Welcome = () =>{
             <Col md={4}>
                 <Select label="Tenant's Date of Birth Year" placeholder="Select Year" fontSize="12"
                 options={GetTenantBirthYears()} />
-                <TextBoxSubTitle label="Tenant must be at least 13 years old." />
+                <TextBoxSubTitle label="Tenant must be at least 18 years old." />
             </Col>
             <Col md={2}></Col>
         </Row>

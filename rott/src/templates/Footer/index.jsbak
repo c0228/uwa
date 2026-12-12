@@ -1,0 +1,435 @@
+import React from "react";
+import { ContainerFluid, Row, Col } from "e-ui-react";
+import "./index.css";
+
+/**
+ * Centralized configuration object for Verify Your Tenant (KYT) Footer.
+ * All text, routes, and placeholders can be customized here or overridden via component props.
+ */
+const DEFAULT_FOOTER_CONFIG = {
+  brand: {
+    name: "Verify Your Tenant",
+    shortName: "KYT",
+    tagline: "Simplifying Rental Agreements Across India.",
+    description:
+      "An end-to-end digital rental documentation platform enabling property owners and tenants to draft, verify, eStamp, and eSign residential and commercial agreements online.",
+    logoUrl: "/",
+    // Set customLogoSrc to an image path/URL to replace the default geometric SVG mark
+    customLogoSrc: null,
+    customLogoAlt: "Verify Your Tenant Logo",
+  },
+  socials: [
+    {
+      id: "linkedin",
+      label: "LinkedIn",
+      href: "#linkedin-url",
+      icon: (
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+        </svg>
+      ),
+    },
+    {
+      id: "twitter",
+      label: "X (Twitter)",
+      href: "#twitter-url",
+      icon: (
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+        </svg>
+      ),
+    },
+    {
+      id: "facebook",
+      label: "Facebook",
+      href: "#facebook-url",
+      icon: (
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z" />
+        </svg>
+      ),
+    },
+  ],
+  navigation: {
+    platform: {
+      heading: "Platform",
+      links: [
+        { label: "Home", href: "/" },
+        { label: "Create Rental Agreement", href: "/create-agreement" },
+        { label: "Residential Agreement", href: "/residential-agreement" },
+        { label: "Commercial Agreement", href: "/commercial-agreement" },
+        { label: "How It Works", href: "/how-it-works" },
+        { label: "Pricing", href: "/pricing" },
+        { label: "Frequently Asked Questions", href: "/faqs" },
+      ],
+    },
+    services: {
+      heading: "Our Services",
+      links: [
+        { label: "Online Rental Agreement", href: "/services/online-rental-agreement" },
+        { label: "Digital eStamping", href: "/services/digital-estamping" },
+        { label: "Online eSignatures", href: "/services/online-esignatures" },
+        { label: "Tenant Verification", href: "/services/tenant-verification" },
+        { label: "Landlord Verification", href: "/services/landlord-verification" },
+        { label: "Agreement Management", href: "/services/agreement-management" },
+      ],
+    },
+    legal: {
+      heading: "Legal & Compliance",
+      links: [
+        { label: "Privacy Policy", href: "/legal/privacy-policy" },
+        { label: "Terms of Use", href: "/legal/terms-of-use" },
+        { label: "Cookie Policy", href: "/legal/cookie-policy" },
+        { label: "Refund & Cancellation Policy", href: "/legal/refund-cancellation" },
+        { label: "Disclaimer", href: "/legal/disclaimer" },
+        { label: "Grievance Redressal", href: "/legal/grievance-redressal" },
+        { label: "Contact / Nodal Officer Details", href: "/legal/nodal-officer" },
+      ],
+    },
+    support: {
+      heading: "Customer Support",
+      links: [
+        { label: "Contact Us", href: "/support/contact" },
+        { label: "Help Centre", href: "/support/help-centre" },
+        { label: "FAQs", href: "/faqs" },
+        { label: "Report an Issue", href: "/support/report-issue" },
+      ],
+      meta: [
+        {
+          label: "Email Support",
+          value: "[support-email-placeholder]",
+          href: "mailto:[support-email-placeholder]",
+        },
+        {
+          label: "Business Hours",
+          value: "[Business Hours Placeholder]",
+          href: null,
+        },
+      ],
+    },
+  },
+  trustPillars: [
+    {
+      id: "secure-docs",
+      title: "Secure Document Handling",
+      subtitle: "Encrypted storage & controlled access",
+      icon: (
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true">
+          <path strokeLinecap="round" strokeLinejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4" />
+        </svg>
+      ),
+    },
+    {
+      id: "digital-signing",
+      title: "Digital Signing Workflows",
+      subtitle: "Supported electronic & Aadhaar-based flows",
+      icon: (
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true">
+          <path strokeLinecap="round" strokeLinejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z" />
+          <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 7.125L16.862 4.487M3 20.25h18" />
+        </svg>
+      ),
+    },
+    {
+      id: "estamping",
+      title: "eStamping Integration",
+      subtitle: "Digital stamp paper procurement support",
+      icon: (
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true">
+          <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+        </svg>
+      ),
+    },
+    {
+      id: "privacy-focused",
+      title: "Privacy-Focused Design",
+      subtitle: "Role-based identity & data protection",
+      icon: (
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+          <path strokeLinecap="round" strokeLinejoin="round" d="M7 11V7a5 5 0 0110 0v4" />
+        </svg>
+      ),
+    },
+  ],
+  coverage: {
+    heading: "Rental Agreement Services Across India",
+    subtext:
+      "Serving property owners and tenants across Indian States & Union Territories. Stamp duty denominations, eStamping availability, and documentation requirements vary according to applicable state regulations.",
+    tags: [
+      "States & Union Territories",
+      "Residential Agreements",
+      "Commercial Agreements",
+    ],
+  },
+  bottomBar: {
+    quickLinks: [
+      { label: "Privacy", href: "/legal/privacy-policy" },
+      { label: "Terms", href: "/legal/terms-of-use" },
+      { label: "Cookies", href: "/legal/cookie-policy" },
+    ],
+    poweredByPrefix: "Powered by",
+    poweredByName: "[Company Name / Configurable Brand]",
+    poweredByHref: "#company-url",
+  },
+};
+
+const Footer = ({ config = DEFAULT_FOOTER_CONFIG }) => {
+  const currentYear = new Date().getFullYear();
+  const { brand, socials, navigation, trustPillars, coverage, bottomBar } = config;
+
+  return (
+    <footer className="kyt-footer-root" role="contentinfo">
+      {/* SECTION A - E: Main Navigation & Brand Architecture */}
+      <div className="kyt-footer-main">
+        <ContainerFluid className="kyt-footer-container">
+          <Row className="gy-5">
+            {/* A. Brand Identity Section */}
+            <Col xl={4} lg={12} md={12}>
+              <div className="kyt-footer-brand">
+                <a
+                  href={brand.logoUrl}
+                  className="kyt-footer-logo-link"
+                  aria-label={`${brand.name} Home`}
+                >
+                  {brand.customLogoSrc ? (
+                    <img
+                      src={brand.customLogoSrc}
+                      alt={brand.customLogoAlt}
+                      className="kyt-footer-logo-img"
+                    />
+                  ) : (
+                    <span className="kyt-footer-logo-mark" aria-hidden="true">
+                      <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                        <rect width="32" height="32" rx="7" fill="#2563EB" />
+                        <path
+                          d="M9 16.5L13.5 21L23 11.5"
+                          stroke="#FFFFFF"
+                          strokeWidth="2.75"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
+                      </svg>
+                    </span>
+                  )}
+                  <div className="kyt-footer-brand-titles">
+                    <span className="kyt-footer-brand-name">{brand.name}</span>
+                    <span className="kyt-footer-brand-badge">{brand.shortName}</span>
+                  </div>
+                </a>
+
+                <p className="kyt-footer-tagline">{brand.tagline}</p>
+                <p className="kyt-footer-description">{brand.description}</p>
+
+                {socials && socials.length > 0 && (
+                  <ul className="kyt-footer-socials" aria-label="Social Media Links">
+                    {socials.map((item) => (
+                      <li key={item.id}>
+                        <a
+                          href={item.href}
+                          className="kyt-footer-social-link"
+                          aria-label={item.label}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {item.icon}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </Col>
+
+            {/* B. Platform Navigation */}
+            <Col xl={2} lg={3} md={6} sm={6} xs={12}>
+              <nav aria-labelledby="kyt-footer-nav-platform">
+                <h2 id="kyt-footer-nav-platform" className="kyt-footer-col-heading">
+                  {navigation.platform.heading}
+                </h2>
+                <ul className="kyt-footer-link-list">
+                  {navigation.platform.links.map((link) => (
+                    <li key={link.label}>
+                      <a href={link.href} className="kyt-footer-link">
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            </Col>
+
+            {/* C. Services */}
+            <Col xl={2} lg={3} md={6} sm={6} xs={12}>
+              <nav aria-labelledby="kyt-footer-nav-services">
+                <h2 id="kyt-footer-nav-services" className="kyt-footer-col-heading">
+                  {navigation.services.heading}
+                </h2>
+                <ul className="kyt-footer-link-list">
+                  {navigation.services.links.map((link) => (
+                    <li key={link.label}>
+                      <a href={link.href} className="kyt-footer-link">
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            </Col>
+
+            {/* D. Legal & Compliance */}
+            <Col xl={2} lg={3} md={6} sm={6} xs={12}>
+              <nav aria-labelledby="kyt-footer-nav-legal">
+                <h2 id="kyt-footer-nav-legal" className="kyt-footer-col-heading">
+                  {navigation.legal.heading}
+                </h2>
+                <ul className="kyt-footer-link-list">
+                  {navigation.legal.links.map((link) => (
+                    <li key={link.label}>
+                      <a href={link.href} className="kyt-footer-link">
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            </Col>
+
+            {/* E. Customer Support */}
+            <Col xl={2} lg={3} md={6} sm={6} xs={12}>
+              <div aria-labelledby="kyt-footer-nav-support">
+                <h2 id="kyt-footer-nav-support" className="kyt-footer-col-heading">
+                  {navigation.support.heading}
+                </h2>
+                <ul className="kyt-footer-link-list">
+                  {navigation.support.links.map((link) => (
+                    <li key={link.label}>
+                      <a href={link.href} className="kyt-footer-link">
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+
+                {navigation.support.meta && navigation.support.meta.length > 0 && (
+                  <div className="kyt-footer-support-meta">
+                    {navigation.support.meta.map((item) => (
+                      <div key={item.label} className="kyt-footer-meta-item">
+                        <span className="kyt-footer-meta-label">{item.label}</span>
+                        {item.href ? (
+                          <a href={item.href} className="kyt-footer-meta-value kyt-footer-meta-link">
+                            {item.value}
+                          </a>
+                        ) : (
+                          <span className="kyt-footer-meta-value">{item.value}</span>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </Col>
+          </Row>
+        </ContainerFluid>
+      </div>
+
+      {/* SECTION F: Trust & Security Strip */}
+      <div className="kyt-footer-trust-strip">
+        <ContainerFluid className="kyt-footer-container">
+          <Row className="gy-3">
+            {trustPillars.map((pillar) => (
+              <Col key={pillar.id} xl={3} lg={6} md={6} sm={6} xs={12}>
+                <div className="kyt-footer-trust-item">
+                  <span className="kyt-footer-trust-icon">{pillar.icon}</span>
+                  <div className="kyt-footer-trust-text">
+                    <span className="kyt-footer-trust-title">{pillar.title}</span>
+                    <span className="kyt-footer-trust-subtitle">{pillar.subtitle}</span>
+                  </div>
+                </div>
+              </Col>
+            ))}
+          </Row>
+        </ContainerFluid>
+      </div>
+
+      {/* SECTION G: India Coverage Section */}
+      <div className="kyt-footer-coverage">
+        <ContainerFluid className="kyt-footer-container">
+          <Row className="align-items-center gy-3">
+            <Col lg={7} md={12}>
+              <div className="kyt-footer-coverage-info">
+                <div className="kyt-footer-coverage-header">
+                  <span className="kyt-footer-coverage-dot" aria-hidden="true" />
+                  <h3 className="kyt-footer-coverage-title">{coverage.heading}</h3>
+                </div>
+                <p className="kyt-footer-coverage-desc">{coverage.subtext}</p>
+              </div>
+            </Col>
+            <Col lg={5} md={12}>
+              <div className="kyt-footer-coverage-tags" aria-label="Service Coverage Categories">
+                {coverage.tags.map((tag) => (
+                  <span key={tag} className="kyt-footer-coverage-pill">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </Col>
+          </Row>
+        </ContainerFluid>
+      </div>
+
+      {/* SECTION H: Bottom Copyright Bar */}
+      <div className="kyt-footer-bottom">
+        <ContainerFluid className="kyt-footer-container">
+          <Row className="align-items-center gy-2">
+            {/* Left: Copyright */}
+            <Col lg={5} md={12} className="text-center text-lg-start">
+              <p className="kyt-footer-copyright">
+                &copy; {currentYear} {brand.name}. All Rights Reserved.
+              </p>
+            </Col>
+
+            {/* Center: Privacy | Terms | Cookies */}
+            <Col lg={3} md={12} className="text-center">
+              <nav aria-label="Quick Legal Links">
+                <ul className="kyt-footer-bottom-links">
+                  {bottomBar.quickLinks.map((item, idx) => (
+                    <React.Fragment key={item.label}>
+                      <li>
+                        <a href={item.href} className="kyt-footer-bottom-link">
+                          {item.label}
+                        </a>
+                      </li>
+                      {idx < bottomBar.quickLinks.length - 1 && (
+                        <li className="kyt-footer-bottom-sep" aria-hidden="true">
+                          |
+                        </li>
+                      )}
+                    </React.Fragment>
+                  ))}
+                </ul>
+              </nav>
+            </Col>
+
+            {/* Right: Powered by */}
+            <Col lg={4} md={12} className="text-center text-lg-end">
+              <p className="kyt-footer-powered">
+                {bottomBar.poweredByPrefix}{" "}
+                {bottomBar.poweredByHref ? (
+                  <a href={bottomBar.poweredByHref} className="kyt-footer-powered-link">
+                    {bottomBar.poweredByName}
+                  </a>
+                ) : (
+                  <span className="kyt-footer-powered-brand">{bottomBar.poweredByName}</span>
+                )}
+              </p>
+            </Col>
+          </Row>
+        </ContainerFluid>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;

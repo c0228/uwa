@@ -1,0 +1,448 @@
+/* ==========================================================================
+   Verify Your Tenant (KYT) - Enterprise LegalTech Footer Styles
+   Scoped strictly with .kyt-footer-*
+   ========================================================================== */
+
+.kyt-footer-root {
+  --kyt-bg-primary: #101827;
+  --kyt-bg-secondary: #0b1220;
+  --kyt-text-primary: #ffffff;
+  --kyt-text-secondary: #aab4c5;
+  --kyt-text-muted: #94a3b8;
+  --kyt-accent: #2563eb;
+  --kyt-accent-hover: #3b82f6;
+  --kyt-divider: #334155;
+
+  background-color: var(--kyt-bg-primary);
+  color: var(--kyt-text-secondary);
+  /* font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.875rem; */
+  line-height: 1.6;
+  border-top: 1px solid var(--kyt-divider);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.kyt-footer-container {
+  max-width: 1320px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   Section A - E: Primary Footer Area
+   -------------------------------------------------------------------------- */
+.kyt-footer-main {
+  padding-top: 4.5rem;
+  padding-bottom: 4rem;
+}
+
+/* Brand Identity */
+.kyt-footer-brand {
+  max-width: 340px;
+}
+
+.kyt-footer-logo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  margin-bottom: 1.125rem;
+  border-radius: 6px;
+}
+
+.kyt-footer-logo-link:focus-visible {
+  outline: 2px solid var(--kyt-accent);
+  outline-offset: 4px;
+}
+
+.kyt-footer-logo-img {
+  height: 32px;
+  width: auto;
+  display: block;
+}
+
+.kyt-footer-logo-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.kyt-footer-brand-titles {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.kyt-footer-brand-name {
+  color: var(--kyt-text-primary);
+ /* font-size: 1.125rem; */
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.kyt-footer-brand-badge {
+  /* font-size: 0.6875rem; */
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--kyt-text-primary);
+  background-color: rgba(37, 99, 235, 0.2);
+  border: 1px solid rgba(37, 99, 235, 0.45);
+  padding: 0.125rem 0.45rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.kyt-footer-tagline {
+  color: var(--kyt-text-primary);
+  /* font-size: 0.9375rem; */
+  font-weight: 500;
+  margin-bottom: 0.625rem;
+}
+
+.kyt-footer-description {
+  color: var(--kyt-text-muted);
+  /* font-size: 0.84375rem; */
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+
+/* Social Links */
+.kyt-footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.kyt-footer-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background-color: var(--kyt-bg-secondary);
+  border: 1px solid var(--kyt-divider);
+  color: var(--kyt-text-secondary);
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.kyt-footer-social-link:hover {
+  color: var(--kyt-text-primary);
+  border-color: var(--kyt-accent);
+  background-color: rgba(37, 99, 235, 0.12);
+  transform: translateY(-2px);
+}
+
+.kyt-footer-social-link:focus-visible {
+  outline: 2px solid var(--kyt-accent);
+  outline-offset: 2px;
+}
+
+/* Column Headings & Navigation Lists */
+.kyt-footer-col-heading {
+  color: var(--kyt-text-primary);
+  /* font-size: 0.75rem; */
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-top: 0;
+  margin-bottom: 1.125rem;
+}
+
+.kyt-footer-link-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.kyt-footer-link {
+  display: inline-block;
+  color: var(--kyt-text-secondary);
+  /* font-size: 0.84375rem; */
+  text-decoration: none;
+  transition: color 0.18s ease, transform 0.18s ease;
+}
+
+.kyt-footer-link:hover {
+  color: var(--kyt-text-primary);
+  transform: translateX(3px);
+}
+
+.kyt-footer-link:focus-visible {
+  outline: 2px solid var(--kyt-accent);
+  outline-offset: 3px;
+  border-radius: 3px;
+  color: var(--kyt-text-primary);
+}
+
+/* Customer Support Meta Details */
+.kyt-footer-support-meta {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(51, 65, 85, 0.65);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.kyt-footer-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.kyt-footer-meta-label {
+  /* font-size: 0.75rem; */
+  font-weight: 500;
+  color: var(--kyt-text-muted);
+}
+
+.kyt-footer-meta-value {
+  /* font-size: 0.8125rem; */
+  color: var(--kyt-text-secondary);
+  word-break: break-word;
+}
+
+.kyt-footer-meta-link {
+  color: var(--kyt-accent-hover);
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+
+.kyt-footer-meta-link:hover {
+  color: var(--kyt-text-primary);
+  text-decoration: underline;
+}
+
+.kyt-footer-meta-link:focus-visible {
+  outline: 2px solid var(--kyt-accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Section F: Trust & Security Strip
+   -------------------------------------------------------------------------- */
+.kyt-footer-trust-strip {
+  background-color: var(--kyt-bg-secondary);
+  border-top: 1px solid var(--kyt-divider);
+  border-bottom: 1px solid var(--kyt-divider);
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.kyt-footer-trust-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.875rem;
+}
+
+.kyt-footer-trust-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background-color: rgba(37, 99, 235, 0.12);
+  border: 1px solid rgba(37, 99, 235, 0.28);
+  color: var(--kyt-accent-hover);
+  flex-shrink: 0;
+}
+
+.kyt-footer-trust-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.kyt-footer-trust-title {
+  color: var(--kyt-text-primary);
+  /* font-size: 0.84375rem; */
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.kyt-footer-trust-subtitle {
+  color: var(--kyt-text-muted);
+  /* font-size: 0.78125rem; */
+  line-height: 1.4;
+}
+
+/* --------------------------------------------------------------------------
+   Section G: India Coverage Section
+   -------------------------------------------------------------------------- */
+.kyt-footer-coverage {
+  background-color: var(--kyt-bg-primary);
+  border-bottom: 1px solid var(--kyt-divider);
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.kyt-footer-coverage-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.kyt-footer-coverage-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--kyt-accent);
+  flex-shrink: 0;
+}
+
+.kyt-footer-coverage-title {
+  color: var(--kyt-text-primary);
+  /* font-size: 0.875rem; */
+  font-weight: 600;
+  margin: 0;
+}
+
+.kyt-footer-coverage-desc {
+  color: var(--kyt-text-muted);
+  /* font-size: 0.8125rem; */
+  margin: 0;
+  max-width: 680px;
+}
+
+.kyt-footer-coverage-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: flex-start;
+}
+
+@media (min-width: 992px) {
+  .kyt-footer-coverage-tags {
+    justify-content: flex-end;
+  }
+}
+
+.kyt-footer-coverage-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3125rem 0.75rem;
+  /* font-size: 0.75rem; */
+  font-weight: 500;
+  color: var(--kyt-text-secondary);
+  background-color: var(--kyt-bg-secondary);
+  border: 1px solid var(--kyt-divider);
+  border-radius: 9999px;
+}
+
+/* --------------------------------------------------------------------------
+   Section H: Bottom Copyright Bar
+   -------------------------------------------------------------------------- */
+.kyt-footer-bottom {
+  background-color: var(--kyt-bg-secondary);
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+  /* font-size: 0.8125rem; */
+  color: var(--kyt-text-muted);
+}
+
+.kyt-footer-copyright,
+.kyt-footer-powered {
+  margin: 0;
+}
+
+.kyt-footer-bottom-links {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.kyt-footer-bottom-link {
+  color: var(--kyt-text-secondary);
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+
+.kyt-footer-bottom-link:hover {
+  color: var(--kyt-text-primary);
+}
+
+.kyt-footer-bottom-link:focus-visible {
+  outline: 2px solid var(--kyt-accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.kyt-footer-bottom-sep {
+  color: var(--kyt-divider);
+  user-select: none;
+}
+
+.kyt-footer-powered-link {
+  color: var(--kyt-text-secondary);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+
+.kyt-footer-powered-link:hover {
+  color: var(--kyt-accent-hover);
+}
+
+.kyt-footer-powered-brand {
+  color: var(--kyt-text-secondary);
+  font-weight: 500;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Adjustments (Tablet & Mobile)
+   -------------------------------------------------------------------------- */
+@media (max-width: 991.98px) {
+  .kyt-footer-main {
+    padding-top: 3.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .kyt-footer-brand {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .kyt-footer-container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .kyt-footer-main {
+    padding-top: 2.75rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .kyt-footer-col-heading {
+    margin-bottom: 0.875rem;
+  }
+
+  .kyt-footer-link-list {
+    gap: 0.75rem;
+  }
+
+  .kyt-footer-link {
+    padding-top: 0.125rem;
+    padding-bottom: 0.125rem;
+  }
+}

@@ -14,8 +14,7 @@ const Header = ({ activeId, menulinks })=>{
              colorConfig={{
               active: { color: '#000', backgroundColor:'' },
               default: { color: Colors.secondary, backgroundColor:'' }
-            }} 
-           />
+            }} />
        </div>
        <div  className="d-flex">
           <Button type="outline-danger" style={{ fontSize:'13px', marginRight:'5px', padding:'5px 10px' }}><b>Login / Signup</b></Button>

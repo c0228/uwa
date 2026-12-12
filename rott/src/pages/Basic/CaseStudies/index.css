@@ -15,3 +15,6 @@
       font-size: 2rem;
       font-weight: 700;
     }
+
+.text-grey { color:#aaa; }
+.border-bottom-dark { border-bottom:1px solid #ccc; }
